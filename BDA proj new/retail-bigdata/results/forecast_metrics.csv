@@ -1,0 +1,4 @@
+Model,MAE,RMSE,MAPE_%
+Naive (last week),60908.92,71048.51,22.66
+Moving average (4w),50647.79,66283.64,16.78
+Random Forest,126949.78,137664.82,42.33

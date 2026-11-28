@@ -1,0 +1,7 @@
+,value
+raw_rows,541909
+after_duplicates_removed,536641
+cancellation_rows_removed,9251
+after_invalid_qty_price_removed,524878
+non_product_rows_removed,2310
+clean_rows,522568

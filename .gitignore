@@ -1,0 +1,32 @@
+﻿# Python environments
+venv/
+.venv/
+env/
+**/venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Large generated datasets
+**/data/clean_x10.csv
+**/data/clean_x5.csv
+**/data/online_retail_clean.csv

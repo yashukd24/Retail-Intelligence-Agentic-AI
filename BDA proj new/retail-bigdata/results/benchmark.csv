@@ -1,0 +1,10 @@
+Scale,Rows,Engine,Seconds,Rows_per_sec,Matches_baseline
+1x,522568,Python (pandas),0.356,1469403,True
+1x,522568,Hadoop MapReduce (local),3.863,135292,True
+1x,522568,Apache Spark,0.861,606953,True
+5x,2612840,Python (pandas),1.749,1493717,True
+5x,2612840,Hadoop MapReduce (local),20.165,129572,True
+5x,2612840,Apache Spark,2.521,1036408,True
+10x,5225680,Python (pandas),3.523,1483224,True
+10x,5225680,Hadoop MapReduce (local),43.596,119865,True
+10x,5225680,Apache Spark,4.093,1276876,True
